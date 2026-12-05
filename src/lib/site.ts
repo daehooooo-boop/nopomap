@@ -8,7 +8,7 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://nopomap.reyfarm.app",
   keywords: ["노포", "노포 맛집", "노포 지도", "백년가게", "백년가게 맛집", "서울미래유산 식당", "오래된 식당", "전국 노포"],
   creator: { name: "Rey.K", fullName: "김대호", url: "https://reyfarm.app" },
-  copyright: "© 2026 Rey.K",
+  copyright: "© 2026 reyFarm",
 } as const;
 
 /** 데이터 출처. 화면·/about·llms.txt가 같은 목록을 쓴다 */

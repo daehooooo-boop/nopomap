@@ -28,12 +28,9 @@ export default function SiteFooter({ className = "" }: { className?: string }) {
           개인정보·고지
         </Link>
         <span aria-hidden="true">·</span>
-        <span>
-          {SITE.copyright} ·{" "}
-          <a href={SITE.creator.url} rel="author" className="underline">
-            Rey.K가 만든 작은 서비스
-          </a>
-        </span>
+        <a href={SITE.creator.url} rel="author" className="underline">
+          {SITE.copyright}
+        </a>
       </p>
     </footer>
   );
